@@ -1,3 +1,5 @@
 # Agile-Demo# Agile-Demo
-Students: Student A, Student B, Student C
-Branching: `main` = pakka/stable code, `feature/*` = navin kam (PR nantar merge).
+# Agile-Demo
+- Team Members: Student A, Student B, Student C
+- Branching Strategy: `main` holds stable code; `feature/*` branches are for new work and merge via Pull Request.
+
